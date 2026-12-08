@@ -9,5 +9,35 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-092627-2455-KMVQuestion46HilbertNaturalBasisUniqueness",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $K=\\mathbb R$ or $K=\\mathbb C$, and let $A$ be a Hilbert evolution algebra over $K$. Write $A^2=\\operatorname{span}_K\\{xy:x,y\\in A\\}$ and suppose $\\overline{A^2}=A$ in the Hilbert norm.\n\nFor every pair of natural orthonormal bases $(e_i)_{i\\in I}$ and $(f_j)_{j\\in J}$ of the same algebra, must there be a bijection $\\sigma:J\\to I$ and a family $(c_j)_{j\\in J}$ in $K$ such that\n$$\n|c_j|=1,\\qquad f_j=c_j e_{\\sigma(j)}\\qquad(j\\in J)?\n$$\nThe target asserts this for both scalar fields.",
+          "title": "Natural orthonormal basis uniqueness in dense-square Hilbert evolution algebras (Kaygorodov–Martín González–Viruel, Question 46)",
+          "value": "The question tests whether the rigidity of a natural basis in a finite-dimensional perfect evolution algebra extends to complete Hilbert evolution algebras when products span a norm-dense subspace."
+        },
+        "zh": {
+          "statement": "设 $K=\\mathbb R$ 或 $K=\\mathbb C$，$A$ 为 $K$ 上的 Hilbert 演化代数。记 $A^2=\\operatorname{span}_K\\{xy:x,y\\in A\\}$，并假设在 Hilbert 范数下 $\\overline{A^2}=A$。\n\n对同一代数的任意两组自然正交归一基 $(e_i)_{i\\in I}$ 和 $(f_j)_{j\\in J}$，是否总存在双射 $\\sigma:J\\to I$ 及 $K$ 中的标量族 $(c_j)_{j\\in J}$，使得\n$$\n|c_j|=1,\\qquad f_j=c_j e_{\\sigma(j)}\\qquad(j\\in J)?\n$$\n目标断言对这两个标量域均成立。",
+          "title": "稠密平方 Hilbert 演化代数的自然正交归一基唯一性（Kaygorodov–Martín González–Viruel 问题 46）",
+          "value": "本题检验有限维完美演化代数的自然基刚性，能否在积的线性张成仅要求范数稠密时推广到完备的 Hilbert 演化代数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Ivan Kaygorodov",
+          "Cándido Martín González",
+          "Antonio Viruel"
+        ],
+        "locator": "arXiv:2610.22248v1, §2.2.8, p. 26, Question 46, first sentence.",
+        "path": "README.md",
+        "prior_credit": "Elduque and Labra established finite-dimensional perfect natural-basis rigidity, as stated in Theorem 4 of the survey. Vidal, Cadavid and Rodriguez give the defining conditions and a Hilbert realization criterion. Cabrera Casado, Cardoso Gonçalves, Gonçalves, Martín Barquero, Martín González and Ruiz Campos supply the algebraic multiplication table in Example 3.7. Cadavid, Rodriguez and Vidal exhibit the equal-square change of orthonormal basis in Examples 3.6–3.7. The pinned TrureTuring result combines these ingredients to refute the joint real-and-complex assertion by a complete, dense-square complex counterexample.",
+        "revision": "850205ac3afad35aba39713bf7a04be30d07ada0",
+        "sha256": "6bb37fbbbcbd6176cf12365ffcdc1a78b79f800dc45d5bfc5197addb30ef0bb5"
+      },
+      "state": "preparing",
+      "target_digest": "6ffddd96f2310e4f1829f3d9a5b812769dfdaa3a096b1ab9cb8d57e2e615609a"
+    }
+  }
 }
