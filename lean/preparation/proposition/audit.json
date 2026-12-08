@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Separable Hilbert spaces can be represented isometrically on a small countable-coordinate ℓ² model. Transport of algebra and bases makes the small Lean universe sufficient for testing the assertion. Finite-dimensional spaces also have such models.",
+      "clause": "scalar-fields-and-hilbert-space",
+      "conclusion": "The scalar-field split preserves the affirmative answer for every real or complex instance.",
+      "definitions": "NormedAddCommGroup and InnerProductSpace carry the norm and the scalar inner product. CompleteSpace gives norm completeness and SeparableSpace gives separability.",
+      "dependencies": "Survey §1.8 and Vidal, Cadavid and Rodriguez, arXiv:2012.05124v2, §2, Definition 2.2.",
+      "hypotheses": "The vector space is a Hilbert space in the real-or-complex separable convention of reference [118], Definition 2.2.",
+      "nonvacuity": "ℝ and ℂ themselves are valid one-dimensional Hilbert spaces, and ℓ² on the positive integers supplies the infinite-dimensional example.",
+      "quantifiers": "The whole implication is asserted for every eligible H over each of ℝ and ℂ, by the conjunction defining wishpool_target_prop.",
+      "scope_and_credit": "The first sentence is Question 46 in the survey of Kaygorodov, Martín González and Viruel. The Hilbert evolution algebra convention is credited to Vidal, Cadavid and Rodriguez.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "No associativity, unitality, or uniform bound independent of the norm of x is imposed. The zero left multiplier admits any positive bound.",
+      "clause": "product-and-bounded-left-multiplication",
+      "conclusion": "The subsequent basis comparison applies to this one multiplication on the whole space.",
+      "definitions": "The two nested linear maps express bilinearity. The displayed inequality is exactly boundedness of left multiplication.",
+      "dependencies": "Vidal, Cadavid and Rodriguez, arXiv:2012.05124v2, Definition 2.2 and the following commutativity paragraph.",
+      "hypotheses": "The bound may depend on x, as in Definition 2.2(ii). Commutativity gives bounded right multiplication. Uniform boundedness on the complete space then gives joint continuity, as used in survey §1.8.",
+      "nonvacuity": "Usual multiplication on a one-dimensional scalar Hilbert space meets the restrictions. The upstream ℓ² construction has a commutative product from a continuous bilinear map.",
+      "quantifiers": "Every total bilinear product is considered under commutativity and the condition that each fixed x has a positive bound valid for all y.",
+      "scope_and_credit": "Both the survey's continuous product and the original Hilbert-algebra definition are accounted for.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Finite-dimensional subspaces are closed, so density becomes perfection there. In infinite dimension the span need only be dense.",
+      "clause": "dense-square",
+      "conclusion": "The density hypothesis applies to the same algebra for both bases.",
+      "definitions": "A² is the algebraic linear span of all products. Its topological closure uses the Hilbert norm. The top submodule is the entire space.",
+      "dependencies": "The question's dense-square clause, Mathlib Submodule.span and Submodule.topologicalClosure.",
+      "hypotheses": "The premise is norm density of A².",
+      "nonvacuity": "In the fixed ℓ² example every standard vector e(i) is e(i+1) squared, so the product span contains the dense standard-basis span.",
+      "quantifiers": "The product set includes the products of every pair of vectors of H, and its scalar span is taken before the closure.",
+      "scope_and_credit": "Elduque and Labra provide finite-dimensional perfect natural-basis rigidity, cited as Theorem 4 of the survey. The fixed TrureTuring counterexample uses the infinite-dimensional setting.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Finite and empty index types are allowed. In the zero space the two genuine orthonormal basis index sets are both empty.",
+      "clause": "two-natural-orthonormal-bases",
+      "conclusion": "Any two such bases are compared using a cross-index bijection and scalar family.",
+      "definitions": "HilbertBasis denotes a complete orthonormal family. Its basis expansion already gives the norm-convergent expansion of every basis square required in Definition 2.2.",
+      "dependencies": "Reference [118], Definition 2.2(i) and the finite-dimensional discussion, and Mathlib HilbertBasis.",
+      "hypotheses": "Each basis is natural for the same product. Separability permits the at most countable index types.",
+      "nonvacuity": "The standard basis and its rotation in the first two coordinates are complete orthonormal natural bases in the verified ℓ² witness.",
+      "quantifiers": "For all two complete orthonormal bases of the same space and all respective distinct pairs of indices, the off-diagonal products in each basis must vanish.",
+      "scope_and_credit": "Examples 3.6–3.7 of Cadavid, Rodriguez and Vidal show the equal-square change-of-basis mechanism. Both illustrative products in those examples have zero first coordinate, so a separate witness establishes dense square.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The real factors are ±1, and the complex factors lie on the unit circle. Independent index types allow any labeling of either basis.",
+      "clause": "permutation-and-unimodular-scalars",
+      "conclusion": "The affirmative target asserts basis uniqueness up to permutation and unimodular factors in both scalar fields.",
+      "definitions": "A bijection between possibly different index sets expresses permutation after reindexing. Scalar norm one expresses unimodularity.",
+      "dependencies": "The first sentence of Question 46 and the scalar norm in the real or complex field.",
+      "hypotheses": "Both bases satisfy the Hilbert and natural conditions and the products span a dense subspace.",
+      "nonvacuity": "The identity comparison works for a basis paired with itself. In the complex counterexample the first rotated vector has two nonzero standard coordinates, excluding every proposed rescaling and reindexing.",
+      "quantifiers": "For each pair of bases there must exist one bijection from the f-index set to the e-index set and one scalar family satisfying both conditions at every index.",
+      "scope_and_credit": "The survey poses this as a question. Cabrera Casado and coauthors supply the algebraic table in Example 3.7 of arXiv:2505.14584v1. TrureTuring supplies the dense-square Hilbert witness combining this table with the basis rotation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d4486234fa95fe5de6460b30a0fad38f774e3eb44738f9a33b79f750e8df7f48",
+  "repository": "lean4human/L4H-20261208-092627-2455-KMVQuestion46HilbertNaturalBasisUniqueness",
+  "reviewer_operation": "site-review-ZBiBebUH93DmyhVAUJYsplkCd9wy-ZbVWupQDwkWB3c",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Question 46's first sentence poses one yes-or-no assertion. The frozen manuscript and Lean target include the entire class of Hilbert evolution algebras in the cited convention, the dense algebraic-square hypothesis and the permutation with unimodular scaling conclusion. The other three questions appear in the second sentence and are separately identified in the review scope. The fixed upstream result uses a complex counterexample. Its witness meets the registered target's explicit commutativity premise and both natural-basis conditions, so the adapted disproof establishes the negation of the full conjunction.",
+  "source_digest": "6bb37fbbbcbd6176cf12365ffcdc1a78b79f800dc45d5bfc5197addb30ef0bb5",
+  "target_id": "proposition"
+}
