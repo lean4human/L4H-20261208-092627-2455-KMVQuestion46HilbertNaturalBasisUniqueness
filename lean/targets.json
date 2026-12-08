@@ -24,6 +24,30 @@
           "value": "本题检验有限维完美演化代数的自然基刚性，能否在积的线性张成仅要求范数稠密时推广到完备的 Hilbert 演化代数。"
         }
       },
+      "review": {
+        "boundary_cases": "The zero-space comparison uses empty index types. For finite dimensions the density premise gives perfection and natural-basis rigidity. The unrestricted statement admits a countably infinite complex counterexample.",
+        "correspondence": {
+          "conclusion": "Every two such bases differ by a bijection of their index sets and pointwise scalar factors of norm one.",
+          "correspondence": "The topological closure of the product span encodes dense square. Two countably indexed HilbertBasis terms with zero mixed products encode the natural bases. The final conjunction gives the complete affirmative answer over the real and complex fields.",
+          "definitions": "Use a complete separable real or complex inner product space, a total commutative bilinear product with bounded left multiplication, and complete orthonormal natural bases as in the survey and its reference [118].",
+          "hypotheses": "The norm closure of the algebraic span of all products is the whole space. Both bases are natural for this product.",
+          "reviewer": "site-review-ZBiBebUH93DmyhVAUJYsplkCd9wy-ZbVWupQDwkWB3c",
+          "scope": "The registered source is the first sentence of Question 46. The second sentence asks three further questions on bounded derivations, bounded automorphisms and the basis-dependent linear evolution operator's spectral theory.",
+          "source_statement": "If the square of a Hilbert evolution algebra is dense, is its natural orthonormal basis unique up to permutation and unimodular scalars?"
+        },
+        "dependencies": "Survey arXiv:2610.22248v1 §1.8 and §2.2.8, reference [118] arXiv:2012.05124v2 Definition 2.2, and Mathlib's HilbertBasis and topological closure of a submodule.",
+        "domains": "Real and complex scalars, separable complete Hilbert spaces, total bilinear products, and two at most countable index sets including finite ones.",
+        "evidence": {
+          "audit_sha256": "4fb6554447f241e8212d00055bfacb215f0dcc88fbb7b20aba27e3b82a77713c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d4486234fa95fe5de6460b30a0fad38f774e3eb44738f9a33b79f750e8df7f48"
+        },
+        "nonvacuity": "The one-dimensional scalar algebra meets every premise with its unit basis. In the complex ℓ² counterexample the standard basis vectors are squares and two natural orthonormal bases exist.",
+        "preparer": "site-publication-850205ac3afad35aba39713bf7a04be30d07ada0",
+        "reviewer": "site-review-ZBiBebUH93DmyhVAUJYsplkCd9wy-ZbVWupQDwkWB3c",
+        "source_sha256": "6bb37fbbbcbd6176cf12365ffcdc1a78b79f800dc45d5bfc5197addb30ef0bb5",
+        "target_digest": "6ffddd96f2310e4f1829f3d9a5b812769dfdaa3a096b1ab9cb8d57e2e615609a"
+      },
       "source": {
         "authors": [
           "Ivan Kaygorodov",
@@ -36,7 +60,7 @@
         "revision": "850205ac3afad35aba39713bf7a04be30d07ada0",
         "sha256": "6bb37fbbbcbd6176cf12365ffcdc1a78b79f800dc45d5bfc5197addb30ef0bb5"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "6ffddd96f2310e4f1829f3d9a5b812769dfdaa3a096b1ab9cb8d57e2e615609a"
     }
   }
